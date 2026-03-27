@@ -1,0 +1,416 @@
+/* ── HERO ── */
+.hero {
+  min-height: 60vh;
+  padding: 140px 48px 80px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.heroOrb {
+  position: absolute;
+  top: -150px;
+  right: -80px;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(34,211,238,0.1) 0%, transparent 65%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.heroInner {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+.h1 {
+  font-family: var(--font-syne), sans-serif;
+  font-size: 64px;
+  font-weight: 800;
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  margin-bottom: 32px;
+}
+
+.heroSub {
+  font-size: 16px;
+  color: var(--text2);
+  line-height: 1.8;
+  max-width: 560px;
+  margin-bottom: 40px;
+}
+
+.heroBtns {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+/* ── SEÇÕES ── */
+.section {
+  position: relative;
+  z-index: 1;
+}
+
+.sectionAlt {
+  background: var(--surf);
+  border-top: 0.5px solid var(--b2);
+  border-bottom: 0.5px solid var(--b2);
+  position: relative;
+  z-index: 1;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 100px 48px;
+}
+
+.divider {
+  width: 100%;
+  border: none;
+  border-top: 0.5px solid var(--b2);
+}
+
+.h2 {
+  font-family: var(--font-syne), sans-serif;
+  font-size: 44px;
+  font-weight: 800;
+  line-height: 0.93;
+  letter-spacing: -0.03em;
+  margin-bottom: 16px;
+}
+
+.sectionLead {
+  font-size: 16px;
+  color: var(--text2);
+  line-height: 1.75;
+  max-width: 560px;
+  margin-bottom: 64px;
+}
+
+/* ── PROCESSO AGÊNCIAS ── */
+.processoStep {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 48px;
+  padding: 40px 0;
+  border-bottom: 0.5px solid var(--b1);
+  align-items: flex-start;
+}
+
+.processoStep:last-child {
+  border-bottom: none;
+}
+
+.processoNumWrap {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.processoNum {
+  font-family: var(--font-syne), sans-serif;
+  font-size: 48px;
+  font-weight: 800;
+  color: var(--b2);
+  line-height: 1;
+}
+
+.processoLabel {
+  font-family: var(--font-mono), monospace;
+  font-size: 9px;
+  color: var(--text3);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.processoCard {
+  background: var(--surf);
+  border: 0.5px solid var(--b2);
+  border-radius: 8px;
+  padding: 28px;
+  position: relative;
+  overflow: hidden;
+}
+
+.processoCardTop {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--blue), var(--cyan), transparent);
+}
+
+.processoCardTitle {
+  font-family: var(--font-syne), sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 10px;
+}
+
+.processoCardBody {
+  font-size: 13px;
+  color: var(--text2);
+  line-height: 1.75;
+  margin-bottom: 16px;
+}
+
+.processoCardItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin-top: 4px;
+  background: var(--blue3);
+}
+
+.processoCardItemText {
+  font-size: 12px;
+  color: var(--text2);
+  line-height: 1.55;
+}
+
+.processoTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 16px;
+}
+
+.processoTag {
+  font-family: var(--font-mono), monospace;
+  font-size: 8px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 2px;
+  color: var(--cyan);
+  background: rgba(34,211,238,0.07);
+  border: 0.5px solid rgba(34,211,238,0.15);
+}
+
+/* ── PROCESSO EMPRESAS ── */
+.stepsGrid5 {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1px;
+  background: var(--b1);
+  border: 0.5px solid var(--b2);
+}
+
+.stepCard {
+  background: var(--surf);
+  padding: 28px 24px;
+}
+
+.stepNum {
+  font-family: var(--font-mono), monospace;
+  font-size: 9px;
+  color: var(--gold);
+  letter-spacing: 0.16em;
+  margin-bottom: 16px;
+}
+
+.stepTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 8px;
+  line-height: 1.3;
+}
+
+.stepBody {
+  font-size: 12px;
+  color: var(--text2);
+  line-height: 1.65;
+}
+
+/* ── COMPARATIVO ── */
+.compGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  background: var(--b1);
+  border: 0.5px solid var(--b2);
+}
+
+.compCol {
+  padding: 40px 36px;
+}
+
+.compColLeft {
+  background: var(--bg);
+}
+
+.compColRight {
+  background: var(--surf2);
+}
+
+.compHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 28px;
+  padding-bottom: 20px;
+  border-bottom: 0.5px solid var(--b1);
+}
+
+.compDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.compTitle {
+  font-family: var(--font-syne), sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.compItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 0.5px solid var(--b1);
+}
+
+.compItemDot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+
+.compItemText {
+  font-size: 13px;
+  color: var(--text2);
+  line-height: 1.55;
+}
+
+/* ── PROMESSAS ── */
+.promessasGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background: var(--b1);
+  border: 0.5px solid var(--b2);
+}
+
+.promessaCard {
+  background: var(--bg);
+  padding: 32px 28px;
+}
+
+.promessaIcon {
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+.promessaTitle {
+  font-family: var(--font-syne), sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 8px;
+  line-height: 1.2;
+}
+
+.promessaBody {
+  font-size: 12px;
+  color: var(--text2);
+  line-height: 1.7;
+}
+
+/* ── CTA ── */
+.ctaBox {
+  background: var(--surf2);
+  border: 0.5px solid var(--b2);
+  border-top: 1.5px solid var(--cyan);
+  padding: 64px 48px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 48px;
+  align-items: center;
+}
+
+.ctaTitle {
+  font-family: var(--font-syne), sans-serif;
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--text);
+  line-height: 1.1;
+  margin-bottom: 12px;
+}
+
+.ctaSub {
+  font-size: 14px;
+  color: var(--text2);
+  line-height: 1.7;
+  max-width: 480px;
+}
+
+.ctaRight {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-end;
+}
+
+.ctaHint {
+  font-family: var(--font-mono), monospace;
+  font-size: 9px;
+  color: var(--text3);
+  letter-spacing: 0.1em;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 768px) {
+  .hero { padding: 100px 24px 60px; min-height: auto; }
+  .h1 { font-size: 32px; }
+  .h2 { font-size: 26px; }
+  .container { padding: 60px 24px; }
+
+  .processoStep {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .processoNum { font-size: 32px; }
+
+  .stepsGrid5 { grid-template-columns: 1fr 1fr; }
+
+  .compGrid { grid-template-columns: 1fr; }
+
+  .promessasGrid { grid-template-columns: 1fr 1fr; }
+
+  .ctaBox {
+    grid-template-columns: 1fr;
+    padding: 40px 24px;
+    gap: 24px;
+  }
+
+  .ctaRight { align-items: flex-start; }
+  .ctaTitle { font-size: 24px; }
+  .heroBtns { flex-direction: column; }
+}
+
+@media (max-width: 375px) {
+  .h1 { font-size: 28px !important; line-height: 1 !important; }
+  .h2 { font-size: 22px !important; }
+}

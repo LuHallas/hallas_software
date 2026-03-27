@@ -1,0 +1,488 @@
+/* ── HERO ── */
+.hero {
+  min-height: 85vh;
+  padding: 140px 48px 80px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.heroOrb1 {
+  position: absolute;
+  top: -150px;
+  right: -80px;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(212,170,86,0.1) 0%, transparent 65%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.heroOrb2 {
+  position: absolute;
+  bottom: -100px;
+  left: -100px;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(30,111,217,0.1) 0%, transparent 65%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.heroGrid {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 80px;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.h1 {
+  font-family: var(--font-syne), sans-serif;
+  font-size: 64px;
+  font-weight: 800;
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  margin-bottom: 32px;
+}
+
+.heroSub {
+  font-size: 16px;
+  color: var(--text2);
+  line-height: 1.8;
+  margin-bottom: 40px;
+  max-width: 500px;
+}
+
+.heroBtns {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+/* ── HERO CARD ── */
+.heroCard {
+  background: var(--surf);
+  border: 0.5px solid var(--b2);
+  border-radius: 8px;
+  padding: 24px;
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.heroCardTop {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), var(--blue3), transparent);
+}
+
+.heroCardLabel {
+  font-family: var(--font-mono), monospace;
+  font-size: 9px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text3);
+  margin-bottom: 16px;
+}
+
+.heroCardRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 4px;
+  margin-bottom: 6px;
+}
+
+.heroCardRowText {
+  font-family: var(--font-mono), monospace;
+  font-size: 9px;
+  color: var(--text2);
+  flex: 1;
+}
+
+.dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* ── SEÇÕES ── */
+.section {
+  position: relative;
+  z-index: 1;
+}
+
+.sectionAlt {
+  background: var(--surf);
+  border-top: 0.5px solid var(--b2);
+  border-bottom: 0.5px solid var(--b2);
+  position: relative;
+  z-index: 1;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 100px 48px;
+}
+
+.divider {
+  width: 100%;
+  border: none;
+  border-top: 0.5px solid var(--b2);
+}
+
+.h2 {
+  font-family: var(--font-syne), sans-serif;
+  font-size: 44px;
+  font-weight: 800;
+  line-height: 0.93;
+  letter-spacing: -0.03em;
+  margin-bottom: 16px;
+}
+
+.sectionLead {
+  font-size: 16px;
+  color: var(--text2);
+  line-height: 1.75;
+  max-width: 560px;
+  margin-bottom: 64px;
+}
+
+/* ── PERFIS ── */
+.grid3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.perfilCard {
+  background: var(--surf);
+  border: 0.5px solid var(--b2);
+  border-radius: 8px;
+  padding: 28px;
+}
+
+.perfilIcon {
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+.perfilTitle {
+  font-family: var(--font-syne), sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 10px;
+  line-height: 1.2;
+}
+
+.perfilBody {
+  font-size: 12px;
+  color: var(--text2);
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.tagItem {
+  font-family: var(--font-mono), monospace;
+  font-size: 8px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: 2px;
+}
+
+.infoBlock {
+  padding: 20px 28px;
+  background: rgba(30,111,217,0.07);
+  border: 0.5px solid rgba(30,111,217,0.2);
+  border-radius: 6px;
+  margin-top: 32px;
+}
+
+.infoBlockLabel {
+  font-family: var(--font-mono), monospace;
+  font-size: 9px;
+  color: var(--blue3);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+/* ── SERVIÇOS ── */
+.servicosGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  background: var(--b1);
+}
+
+.servicoCard {
+  background: var(--surf);
+  padding: 40px 36px;
+  display: grid;
+  grid-template-columns: 52px 1fr;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.servicoIcon {
+  width: 52px;
+  height: 52px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  border: 0.5px solid var(--b2);
+  flex-shrink: 0;
+}
+
+.servicoNum {
+  font-family: var(--font-mono), monospace;
+  font-size: 9px;
+  color: var(--text3);
+  letter-spacing: 0.16em;
+  margin-bottom: 8px;
+}
+
+.servicoTitle {
+  font-family: var(--font-syne), sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 10px;
+  line-height: 1.2;
+}
+
+.servicoBody {
+  font-size: 13px;
+  color: var(--text2);
+  line-height: 1.75;
+  margin-bottom: 16px;
+}
+
+.servicoItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.servicoItemDot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--blue3);
+  flex-shrink: 0;
+  margin-top: 5px;
+}
+
+.servicoItemText {
+  font-size: 12px;
+  color: var(--text2);
+  line-height: 1.5;
+}
+
+/* ── COMO COMEÇAR ── */
+.comecaGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+}
+
+.opcaoCard {
+  background: var(--surf);
+  border: 0.5px solid var(--b2);
+  border-radius: 8px;
+  padding: 28px;
+  margin-bottom: 16px;
+}
+
+.opcaoLabel {
+  font-family: var(--font-mono), monospace;
+  font-size: 9px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.opcaoTitle {
+  font-family: var(--font-syne), sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 10px;
+}
+
+.opcaoBody {
+  font-size: 13px;
+  color: var(--text2);
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+.opcaoItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.opcaoArrow {
+  font-family: var(--font-mono), monospace;
+  font-size: 9px;
+  color: var(--blue3);
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.opcaoItemText {
+  font-size: 12px;
+  color: var(--text2);
+}
+
+.processoLabel {
+  font-family: var(--font-mono), monospace;
+  font-size: 9px;
+  color: var(--text3);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.processoStep {
+  padding: 24px 0;
+  border-bottom: 0.5px solid var(--b1);
+  display: grid;
+  grid-template-columns: 40px 1fr;
+  gap: 16px;
+}
+
+.processoStepNum {
+  font-family: var(--font-syne), sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--b2);
+  line-height: 1;
+}
+
+.processoStepTitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+
+.processoStepBody {
+  font-size: 12px;
+  color: var(--text2);
+  line-height: 1.65;
+}
+
+/* ── CTA ── */
+.ctaBox {
+  background: var(--surf2);
+  border: 0.5px solid var(--b2);
+  border-top: 1.5px solid var(--gold);
+  padding: 64px 48px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 48px;
+  align-items: center;
+}
+
+.ctaTitle {
+  font-family: var(--font-syne), sans-serif;
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--text);
+  line-height: 1.1;
+  margin-bottom: 12px;
+}
+
+.ctaSub {
+  font-size: 14px;
+  color: var(--text2);
+  line-height: 1.7;
+  max-width: 480px;
+}
+
+.ctaRight {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-end;
+}
+
+.ctaHint {
+  font-family: var(--font-mono), monospace;
+  font-size: 9px;
+  color: var(--text3);
+  letter-spacing: 0.1em;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 1024px) {
+  .heroGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 100px 24px 60px;
+    min-height: auto;
+  }
+
+  .h1 { font-size: 32px; }
+  .h2 { font-size: 26px; }
+
+  .container { padding: 60px 24px; }
+
+  .grid3 { grid-template-columns: 1fr; }
+
+  .servicosGrid { grid-template-columns: 1fr; }
+
+  .comecaGrid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .ctaBox {
+    grid-template-columns: 1fr;
+    padding: 40px 24px;
+    gap: 24px;
+  }
+
+  .ctaRight { align-items: flex-start; }
+  .ctaTitle { font-size: 24px; }
+  .heroBtns { flex-direction: column; }
+}
+
+@media (max-width: 375px) {
+  .h1 {
+    font-size: 28px !important;
+    line-height: 1 !important;
+  }
+
+  .h2 {
+    font-size: 22px !important;
+  }
+}
