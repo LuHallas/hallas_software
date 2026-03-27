@@ -43,15 +43,16 @@
 }
 
 .navLink {
-    font-family: var(--font-mono), monospace;
-    font-size: 11px;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--text3);
-    padding: 0 14px;
-    text-decoration: none;
-    line-height: 60px;
-    transition: color 0.2s;
+  font-family: var(--font-mono), monospace;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text3);
+  padding: 0 10px;
+  text-decoration: none;
+  line-height: 60px;
+  transition: color 0.2s;
+  white-space: nowrap;
 }
 
 .navLink:hover {
@@ -150,6 +151,30 @@
     justify-content: center;
     border-left: 2px solid var(--cyan);
 }
+
+@media (max-width: 1100px) {
+  .nav {
+    padding: 0 24px;
+  }
+
+  .navLink {
+    font-size: 9px;
+    padding: 0 8px;
+    letter-spacing: 0.08em;
+  }
+
+  .cta {
+    padding: 9px 16px;
+    margin-left: 12px;
+    font-size: 11px;
+  }
+
+  .wordmark {
+    font-size: 11px;
+    letter-spacing: 0.14em;
+  }
+}
+
 
 @media (max-width: 768px) {
     .nav {
